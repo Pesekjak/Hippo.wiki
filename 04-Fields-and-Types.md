@@ -38,7 +38,7 @@ preimport:
 
 public skript class org.blub.Blub:
     public String name = "Blub"
-    protected char blubCharacters = 'B'
+    protected char blubSymbol = 'B'
     public and static Integer[] IDs
 
 on load:
