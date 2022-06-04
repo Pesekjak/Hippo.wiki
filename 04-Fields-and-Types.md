@@ -19,7 +19,9 @@ To make an array type, you add `[]` after the Primitive or Java Type as many tim
 ---
 
 ## Fields
+
 For each field, you have to specify its modifiers, name, and type. You use the Pair expression for that. You can predefine the value of the field by adding `= %-object%` at the end. If the value is not defined, it's either `null` or `0` when using a primitive data type.
+
 ---
 
 **Syntax:**
