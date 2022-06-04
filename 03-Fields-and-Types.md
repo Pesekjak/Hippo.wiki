@@ -19,7 +19,7 @@ To make an array type, you add `[]` after the Primitive or Java Type as many tim
 ---
 
 ## Fields
-For each field, you have to specify its modifiers, name, and type. You use the Pair expression for that. You can predefine the value of the field by adding `= %-object%` at the end. If the value is not defined, it's either `null` or `0` when using a primitive data type.
+For each field, you have to specify its modifiers, name, and type. You use the Pair expression for that. You can predefine the value of the field by adding `= %-object%` at the end. If the value is not defined, it's either `null` or `0` when using a primitive data type. Predefining fields like that is experimental and you can encounter some issues, especially with Primitive and Array fields. Because of that setting fields in static blocks and constructors is recommended.
 
 ---
 
@@ -30,15 +30,19 @@ For each field, you have to specify its modifiers, name, and type. You use the P
 ---
 **Example:**
 ```js
+import:
+    java.lang.Integer
+    java.lang.String
+
 preimport:
     org.blub.Blub
 
 public skript class org.blub.Blub:
     public String name = "Blub"
-    protected char[] blubCharacters = ['B', 'l', 'u' and 'b']
-    public and static boolean isBlob = true
+    protected char blubCharacters = 'B'
+    public and static Integer[] IDs
 
 on load:
     set {_name} to new Blub().name
-    broadcast "Blub is a blob" if Blub.isBlob is true
+    broadcast "%{_name}%"
 ```
