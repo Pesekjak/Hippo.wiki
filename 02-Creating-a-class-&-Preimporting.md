@@ -23,7 +23,7 @@ preimport:
 In order to create a new class, you need to specify its modifiers, full name, and class type, class is then automatically compiled once it's parsed.
 
 ### Modifiers
-Possible modifiers are `public`, `private`, `protected`, `final`, `static`, `abstract`, `transient`, `synchronized`, `volatile`, `native`, `strictfp` and `default`. All of them work the same as they would work in Java except for the default one, which is a custom one added by Hippo, adding no extra properties. (can be used as package protected).
+Possible modifiers are `public`, `private`, `protected`, `final`, `static`, `abstract`, `transient`, `synchronized`, `volatile`, `native`, `strictfp` and `default`. All of them work the same as they would work in Java except for the default one, which is a custom one added by Hippo, adding no extra properties. (can be for package protected access).
 
 ### Class Types
 Possible class types are `class`, `interface`, `record`, `enum` and `annotation`. They all represent their Java versions, more about how to work with them later.
