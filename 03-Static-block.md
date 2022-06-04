@@ -13,5 +13,8 @@ preimport:
 
 public skript class org.blub.Blub:
     static:
-        broadcast "Blub class exists!!"
+        broadcast "%Blub.class% exists!!"
+
+on load:
+    set {_blub} to new Blub()
 ```
