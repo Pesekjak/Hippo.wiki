@@ -36,6 +36,10 @@ Possible class types are `class`, `interface`, `record`, `enum` and `annotation`
 ---
 **Example:**
 ```js
+preimport:
+    org.blub.Blub
+    org.blub.Bleb
+
 public skript class org.blub.Blub:
 public skript class org.blub.Bleb:
 ```
