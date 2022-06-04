@@ -35,7 +35,7 @@ preimport:
 
 public skript class org.blub.Blub:
     public String name = "Blub"
-    protected char blubCharacter = 'B'
+    protected char[] blubCharacters = ['B', 'l', 'u' and 'b']
     public and static boolean isBlob = true
 
 on load:
