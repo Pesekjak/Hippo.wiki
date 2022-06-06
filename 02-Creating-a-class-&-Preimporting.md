@@ -1,7 +1,7 @@
 ## Pre-Importing
 The first thing you need to learn in Hippo before creating your classes is a pre-importing system. If you want to import a class in skript-reflect, you use the import section. However, classes, you're going to create using Hippo don't exist yet, thus you can't import them the usual way.
 
-To import the classes that don't exist yet and will be compiled, later on, you can use the Hippo's pre-import system. It works the same way as the skript-reflect's import section.
+To import the classes that don't exist yet and will be compiled later on, you can use the Hippo's pre-import system. It works the same way as the skript-reflect's import section.
 
 ---
 **Syntax:**
