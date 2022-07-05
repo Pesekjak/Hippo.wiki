@@ -96,7 +96,7 @@ preimport:
     org.blub.annotations.Bleb
 
 public skript annotation org.blub.annotations.Bleb:
-    annotations: @Retention(value = !RetentionPolicy:RUNTIME) and @Target(value = ![!ElementType!Type])
+    annotations: @Retention(value = !RetentionPolicy:RUNTIME) and @Target(value = ![!ElementType:Type])
     public String key() default ""
 ```
 
