@@ -5,9 +5,8 @@ To import the classes that don't exist yet and will be compiled later on, you ca
 
 ---
 **Syntax:**
-* EvtPreImport - `pre[-]import` : Section for pre-importing classes.
-* EffPreImport - `<([a-zA-Z_$][a-zA-Z\d_$]*\.)*[a-zA-Z_$][a-zA-Z\d_$]*> [as <[a-zA-Z0-9]*>]` : Pre-imports a class for the current script.
-* ExprPreImport - `<[a-zA-Z0-9]*>[*]` : Returns a Java Type for a PreImported class.
+* `pre[-]import` : Section for pre-importing classes.
+* `<fully qualified name> [as <alias>]` : Pre-imports a class for the current script.
 
 ---
 **Example:**
@@ -20,10 +19,10 @@ preimport:
 ---
 
 ## Creating the first class
-In order to create a new class, you need to specify its modifiers, full name, and class type, class is then automatically compiled once it's parsed.
+In order to create a new class, you need to specify its modifiers, full name, and class type, class is then automatically compiled once it's parsed and loaded.
 
 ### Modifiers
-Possible modifiers are `public`, `private`, `protected`, `final`, `static`, `abstract`, `transient`, `synchronized`, `volatile`, `native`, `strictfp` and `default`. All of them work the same as they would work in Java except for the default one, which is a custom one added by Hippo, adding no extra properties. (can be for package protected access).
+Possible modifiers are `public`, `private`, `protected`, `final`, `static`, `abstract`, `transient`, `synchronized`, `volatile`, `native`, `strictfp` and `default`. All of them work the same as they would work in Java except for the default one, which is a custom one added by Hippo, adding no extra properties. (can be used for package-protected access).
 
 ### Class Types
 Possible class types are `class`, `interface`, `record`, `enum` and `annotation`. They all represent their Java versions, more about how to work with them later.
@@ -31,7 +30,7 @@ Possible class types are `class`, `interface`, `record`, `enum` and `annotation`
 ---
 
 **Syntax:**
-* EvtNewSkriptClass - `%-javamodifiers% [skript(-| )]%skriptclasstype% <([a-zA-Z_$][a-zA-Z\d_$]*\.)*[a-zA-Z_$][a-zA-Z\d_$]*> [extends %-javatype%] [implements %-javatypes%]` : Creates new Hippo Skript Class.
+* `%-modifiers% [skript(-| )]%classtype% <fully qualified name>[([%-pairs%])] [extends %-javatype%] [implements %-javatypes%]` : Creates new Hippo Skript Class.
 
 ---
 **Example:**
