@@ -1,20 +1,19 @@
 ## Types
-Before adding new fields to your classes, you need to learn about types. Each field has its own data type, and same as in Java, you can split these Types into 2 groups, primitive and non-primitive. Hippo allows you to use both. To set a type to your field, you either use JavaType, Type, Primitive or PrimitiveType expressions.
+Before adding new fields to your classes, you need to learn about types. Each field has its own data type, and same as in Java, you can split these Types into 2 groups, primitive and non-primitive. Hippo allows you to use both. To set a type to your field, you either use JavaType, ComplexType or PrimitiveType expressions.
 
 ### Primitives
 You can choose from `boolean`, `char`, `byte`, `short`, `int`, `float`, `long`, `double` and `void`. All of them represent their Java variants, keep in mind using void primitive in some places is illegal.
 
 #### Characters
-To get characters in your code easily, Hippo introduces a new type for them, `character`. You can easily use it the same way you would in Java - `'X'`.
+To get characters in your code easily, Hippo introduces a new type for them, `character`. You can easily use it the same way you would in Java - `'a'`.
 
-### Array Types
-To make an array type, you add `[]` after the Primitive or Java Type as many times as you want, e.g. `int[]`, `Integer[]` or `Integer[][]` for multidimensional arrays.
+### Complex Types
+Complex types are Java array types, to make one, you add `[]` after the PrimitiveType or JavaType as many times as you want, e.g. `int[]`, `Integer[]` or `Integer[][]` for multidimensional arrays.
 
 ---
 
 **Syntax:**
-* ExprType - `%javatype%<^(\[\])*>(1¦|2¦\.\.\.)`, `%javatype%\.\.\.` : Takes a Java Type and adds array and vararg information to it.
-* ExprPrimitiveType - `%primitive%<^(\[\])*>(1¦|2¦\.\.\.)`, `%primitive%\.\.\.` : Takes a Primitive and adds array and vararg information to it.
+* `%javatype|primitivetype%<^(\[\])*>` : Creates an ComplexType from JavaType or PrimitiveType
 
 ---
 
