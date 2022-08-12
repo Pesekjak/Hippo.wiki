@@ -1,13 +1,12 @@
 ## Constructor
 
-The last thing on our list with the basics of Hippo are constructors. Each constructor has to have modifiers and can have arguments. If no constructor is specified, the default one, public with no arguments, is used. Each constructor is split into two parts, before and after object initialization. In the part before initialization, only arguments of the constructor can be used, after initialization, you can also use `this` expression. Each constructor also has a super constructor, about them later, for now, we will keep the super arguments empty. The regex of the syntax has to match the simple name of the current class.
+The last thing on our list with the basics of Hippo are constructors. For each constructor, you need to specify modifiers and you can arguments. If no constructor is specified, the default one with no arguments is used. The first line of the constructor has to be a super call, where you specify the constructor of the superclass and the arguments, if you don't extend any class, you keep both empty and use `super[]()`. For varargs, you again add ... at the end of the arguments line. Don't forget some modifiers and their combinations are illegal and the javatype you specify as second expression of the syntax has to be the current class the constructor is in.
 
 ---
 
 **Syntax:**
-* SecConstructor - `%javamodifiers% <[a-zA-Z0-9]*>\([%-pairs%]\) super\([%-objects%]\) [throws %-javatypes%]` : Creates a new Constructor for the current class.
-* SecInit - `init` : Runs in a Constructor before an object is initialized.
-* SecPostInit - `postinit` : Runs in a Constructor after an object is initialized.
+* `%modifiers% %javatype%\(%-pairs%[...]\) [throws %-javatypes%]` : Creates a new constructor for the current class.
+* `super\[%-primitivetypes/javatypes/complextypes%\]\(%-objects%\)` : Creates a new constructor for the current class.
 
 ---
 
@@ -22,9 +21,9 @@ preimport:
 public skript class org.blub.Blub:
     private String name
     
-    public Blub(String name) super():
-        postinit:
-            set this.name to arg-1 ? "Blub"
+    public Blub(String name):
+        super[]()
+        set this.name to arg-1 ? "Blub"
     
     public String getName():
         return this.name
