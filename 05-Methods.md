@@ -5,7 +5,7 @@ Same as with fields, for each method, you have to specify its modifiers, name, a
 ---
 
 **Syntax:**
-* `%modifiers% %pair%\\(%-pairs%[...]\\) [throws %-javatypes%]` : Creates a new runnable method for the current class.
+* `%modifiers% %pair%\(%-pairs%[...]\) [throws %-javatypes%]` : Creates a new runnable method for the current class.
 * `[the] arg[ument][s](-| )<number>` : Argument of a method or a constructor.
 * `this` : Refers to the current object in a method or constructor.
 * `return %-object%` : Returns a value in a method.
