@@ -13,6 +13,6 @@ Keep in mind wiki is not completed and will be updated as time goes on.
     * Methods
     * Constructors
 * Advanced
-    * Annotations & Constants
+    * Annotations
     * Class Types & Abstraction
 * Examples
