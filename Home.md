@@ -13,6 +13,6 @@ Keep in mind wiki is not completed and will be updated as time goes on.
     * [Methods](https://github.com/Pesekjak/Hippo/wiki/05-Methods)
     * [Constructors](https://github.com/Pesekjak/Hippo/wiki/06-Constructors)
 * Advanced
-    * Annotations
-    * Class Types & Abstraction
+    * [Annotations](https://github.com/Pesekjak/Hippo/wiki/07-Annotations)
+    * **[OUTDATED]** Class Types & Abstraction
 * Examples
