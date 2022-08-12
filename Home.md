@@ -15,9 +15,4 @@ Keep in mind wiki is not completed and will be updated as time goes on.
 * Advanced
     * Annotations & Constants
     * Class Types & Abstraction
-* Others
-    * Class Builder options
-    * Multidimensional Arrays
-    * Java Operators
-    * Others
 * Examples
