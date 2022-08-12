@@ -21,7 +21,7 @@ Complex types are Java array types, to make one, you add `[]` after the Primitiv
 
 ## Fields
 
-For each field, you have to specify its modifiers, name, and type. You use the Pair expression for that - expression that pairs data type and identifier. You can predefine the value of the field by adding `= %-object%` at the end. If the value is not defined, it's either `null` or `0` when using a primitive data type. Keep in mind, void data type is illegal and some modifiers or their combinations are as well.
+For each field, you have to specify its modifiers, name, and data type. You use the Pair expression for that - expression that pairs data type and identifier. You can predefine the value of the field by adding `= %-object%` at the end. If the value is not defined, it's either `null` or `0` when using a primitive data type. Keep in mind, void data type is illegal and some modifiers or their combinations are as well.
 
 ---
 
