@@ -1,5 +1,5 @@
 ## Default Values
-Before learning about annotations, you first need to know what default values are. You can assign different values to annotation parameters, `true`, `false`, strings, characters, default values, and their arrays. Default values represent numbers, class references, and enum references.
+Before learning about annotations, you first need to know what default values are. You can assign different values to annotation parameters, booleans, strings, characters, default values, and their arrays. Default values represent numbers, class references, and enum references.
 
 ### Default number values
 To get a number default value, you add `B`, `S`, `I`, `L`, `F`, or `D` after the number to specify its type. (byte, short, integer, long, float, or double)
