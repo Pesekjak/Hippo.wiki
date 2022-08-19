@@ -30,7 +30,7 @@ Possible class types are `class`, `interface`, `record`, `enum` and `annotation`
 ---
 
 **Syntax:**
-* `%-modifiers% [skript(-| )]%classtype% <fully qualified name>[([%-pairs%])] [extends %-javatype%] [implements %-javatypes%]` : Creates new Hippo Skript Class.
+* `%-modifiers% [skript(-| )]%classtype% <fully qualified name> [extends %-javatype%] [implements %-javatypes%]` : Creates new Hippo Skript Class.
 
 ---
 **Example:**
