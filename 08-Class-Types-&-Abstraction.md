@@ -34,7 +34,7 @@ Records are final data classes whose objective is to simply contain data and car
 preimport:
     org.blub.Blub
 
-public skript class org.blub.Blub(String name, double size):
+public skript record org.blub.Blub(String name, double size):
 ```
 
 ---
