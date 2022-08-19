@@ -1,8 +1,8 @@
 ## Class Types
-In Hippo, you can choose from different class types to specify the functions of your class (Same as in Java). You can select from `class`, `interface`, `record`, `enum` and `annotation`, you can specify it when creating a new class. You should be already familiar with `class` class type, so let's discuss the others one by one.
+In Hippo, you can choose from different class types to specify the functions of your class (same as in Java). You can select from `class`, `interface`, `record`, `enum` and `annotation`, you can specify it when creating a new class. You should be already familiar with `class` class type, so let's discuss the others one by one.
 
 ### Interface
-Interface class is abstract and can contain methods with empty bodies. Interfaces can't have constructors so they can't extend other classes and they can't have fields. To make an abstract method in the interface, use `public` and `abstract` modifiers. To make a method with the body (alternative to Java method with `default` modifier) use just the `public` modifier.
+Interface class is abstract and can contain methods with empty bodies. Interfaces can't have constructors so they can't extend other classes and they can only have static fields. `public` is the only access modifier you can use for interfaces and also required. Methods with no bodies need to have `abstract` modifier defined.
 
 ---
 
