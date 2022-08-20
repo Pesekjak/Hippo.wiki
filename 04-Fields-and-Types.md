@@ -26,7 +26,7 @@ For each field, you have to specify its modifiers, name, and data type. You use 
 ---
 
 **Syntax:**
-* `(%primitivetype/javatype/complextype%) <identifier>"` : Pairs data type and identifier together.
+* `(%primitivetype/javatype/complextype%) <identifier>` : Pairs data type and identifier together.
 * `%modifiers% %pair% [= %-object%]` : Creates a new field for the current class.
 
 ---
