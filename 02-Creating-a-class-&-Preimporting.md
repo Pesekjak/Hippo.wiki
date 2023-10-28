@@ -1,7 +1,8 @@
-## Pre-Importing
-The first thing you need to learn in Hippo before creating your classes is a pre-importing system. If you want to import a class in skript-reflect, you use the import section. However, classes, you're going to create using Hippo don't exist yet, thus you can't import them the usual way.
+## Pre-Import System
 
-To import the classes that don't exist yet and will be compiled later on, you can use the Hippo's pre-import system. It works the same way as the skript-reflect's import section.
+Before getting into the creation of your classes with Hippo, it's crucial to grasp the concept of the pre-import system. If you want to import a class in skript-reflect, you use the import section. However, classes, you're going to create using Hippo do not exist yet. Because of that you can not import them the usual way.
+
+To address this issue, Hippo introduces the pre-import system, similar to skript-reflect import section but for custom classes.
 
 ---
 **Syntax:**
@@ -13,7 +14,7 @@ To import the classes that don't exist yet and will be compiled later on, you ca
 ```js
 preimport:
     org.blub.Blub
-    org.blub.Bleb as MyBleb
+    org.blub.Blob as MyBlob
 ```
 
 ---
