@@ -13,4 +13,4 @@ Before proceeding, please note the following requirements for Hippo:
 > **Important**
 > Because of many Skript API changes introduced in 2.7, Hippo is not compatible with older versions of Skript nor skript-reflect. Before reporting any issues, ensure that you are using the supported versions.
 
-Before delving into how Hippo works and creating custom classes, it is highly recommended that you possess a solid understanding of both Skript and skript-reflect and additionally, a little bit of Java.
+Before diving into how Hippo works and creating custom classes, it is highly recommended that you possess a solid understanding of both Skript and skript-reflect and additionally, a little bit of Java.
