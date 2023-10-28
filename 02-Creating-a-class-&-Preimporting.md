@@ -14,7 +14,7 @@ To address this issue, Hippo introduces the pre-import system, similar to skript
 ```js
 preimport:
     org.blub.Blub
-    org.blub.Blob as MyBlob
+    hello.Foo as Bar
 ```
 
 ---
@@ -66,10 +66,14 @@ Plus one extra - `default`, which has no effect and can be used for package-prot
 ---
 
 ## Creating the first class
-To create new class, you first need to pre-import it, then you can use its alias to define it. 
+To create new class, you first need to pre-import it, then you can use its alias to define it. You have to choose between 3 class types: `class`, `interface` and `enum.`
 
-### Class Types
-Possible class types are `class`, `interface`, `record`, `enum` and `annotation`. They all represent their Java versions, more about how to work with them later.
+* **Class** represents a blueprint for objects. It encapsulates data for the object and methods to manipulate that data.
+* **Interface** defines a collection of abstract methods without any implementation. It establishes a contract that implementing classes must adhere to.
+* **Enum** is a special data type that represents a fixed set of constants. Enums are often used to define a collection of related values that represent distinct categories or options.
+
+> **Note**
+> Hippo currently does not support creation of custom annotations and records.
 
 ---
 
@@ -80,9 +84,8 @@ Possible class types are `class`, `interface`, `record`, `enum` and `annotation`
 **Example:**
 ```js
 preimport:
-    org.blub.Blub
-    org.blub.Bleb
+    animals.Elephant
+    animals.Animal
 
-public skript class org.blub.Blub:
-public skript class org.blub.Bleb:
+public class Elephant extends Animal:
 ```
