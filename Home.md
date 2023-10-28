@@ -7,7 +7,7 @@ Keep in mind wiki is not completed and will be updated as time goes on.
 ## Wiki Pages
 * [Getting Started](https://github.com/Pesekjak/Hippo/wiki/01-Getting-Started)
 * Basics
-    * [Creating a class & Preimporting](https://github.com/Pesekjak/Hippo/wiki/02-Creating-a-class-&-Preimporting)
+    * [Preimporting, Modifiers, First class](https://github.com/Pesekjak/Hippo/wiki/02-Preimporting,-Modifiers,-First-Class)
     * [Static block](https://github.com/Pesekjak/Hippo/wiki/03-Static-block)
     * [Fields and Types](https://github.com/Pesekjak/Hippo/wiki/04-Fields-and-Types)
     * [Methods](https://github.com/Pesekjak/Hippo/wiki/05-Methods)
