@@ -88,4 +88,7 @@ preimport:
     animals.Animal
 
 public class Elephant extends Animal:
+
+    public Elephant():
+        super[]()
 ```
