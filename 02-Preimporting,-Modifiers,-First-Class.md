@@ -72,7 +72,7 @@ To create new class, you first need to pre-import it, then you can use its alias
 * **Interface** defines a collection of abstract methods without any implementation. It establishes a contract that implementing classes must adhere to.
 * **Enum** is a special data type that represents a fixed set of constants. Enums are often used to define a collection of related values that represent distinct categories or options.
 
-> **Note**
+> [!NOTE]
 > Hippo currently does not support creation of custom annotations and records.
 
 ---
