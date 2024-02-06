@@ -22,7 +22,7 @@ import:
 preimport:
 	hippo.classes.ParticleListener
 
-public skript class hippo.classes.ParticleListener extends PacketAdapter:
+public skript class ParticleListener extends PacketAdapter:
 	
 	public ParticleListener():
 		super[Plugin, ListenerPriority, PacketType[]](Skript.getInstance(), ListenerPriority.NORMAL, [PacketType.Play.Server.WORLD_PARTICLES as PacketType])
