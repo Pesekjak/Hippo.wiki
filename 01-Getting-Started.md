@@ -7,8 +7,8 @@
 
 ## Pre-installation Checklist
 Before proceeding, please note the following requirements for Hippo:
-- **Skript Version 2.8 or higher**
-- **skript-reflect Version 2.4 or higher**
+- **Skript Version 2.9.0 or higher**
+- **skript-reflect Version 2.5.1 or higher**
 
 > [!IMPORTANT]
 > Because of many Skript API changes introduced in newer versions, Hippo is not compatible with older versions of Skript nor skript-reflect. Before reporting any issues, ensure that you are using the supported versions.
